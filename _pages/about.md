@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "About me"
-excerpt: "Ph.D. student in Statistics at the University of Minnesota. Research in statistical genetics, sports analytics, and dimension reduction."
+excerpt: "Ph.D. candidate in Statistics at the University of Minnesota. Research in statistical genetics, sports analytics, and dimension reduction."
 author_profile: true
 redirect_from: 
   - /about/
@@ -14,7 +14,7 @@ redirect_from:
 
 ## About
 
-I am a Ph.D. student in Statistics at the [University of Minnesota, Twin Cities](https://twin-cities.umn.edu/), advised by Prof. [Aaron J. Molstad](https://ajmolstad.github.io/) in the [School of Statistics](https://cla.umn.edu/statistics).
+I am a Ph.D. candidate in Statistics at the [University of Minnesota, Twin Cities](https://twin-cities.umn.edu/), advised by Prof. [Aaron J. Molstad](https://ajmolstad.github.io/) in the [School of Statistics](https://cla.umn.edu/statistics).
 
 Previously, I received my B.Eng. from [Tsinghua University](https://www.tsinghua.edu.cn/en/) with a minor in [Statistics](https://www.stat.tsinghua.edu.cn/en/). During my undergraduate studies, I worked with Prof. [Jingyi Zhang](http://www.stat.tsinghua.edu.cn/en/teambuilder/faculty/jingyi-zhang/) and Prof. [Bingxin Zhao](https://www.bingxinzhao.com/).
 

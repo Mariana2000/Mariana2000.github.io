@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Xieheng Wang"
 title_separator          : "-"
 name                     : &name "Xieheng Wang"
-description              : &description "Ph.D. student in Statistics"
+description              : &description "Ph.D. candidate in Statistics"
 url                      : https://mariana2000.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Mariana2000/Mariana2000.github.io"
@@ -78,7 +78,7 @@ analytics:
 author:
   name             : "Xieheng Wang"
   avatar           : "profile.png"
-  bio              : "Ph.D. Student in Statistics, University of Minnesota"
+  bio              : "Ph.D. Candidate in Statistics, University of Minnesota"
   location         : "Minneapolis, MN"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
